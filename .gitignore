@@ -1,0 +1,7 @@
+.env
+application api
+__pycache__/
+*.py[cod]
+tempCodeRunnerFile.py
+.vscode/
+FunFit/
